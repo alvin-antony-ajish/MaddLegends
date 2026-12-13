@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://3mrrdic2wr0p"]
+
+[ext_resource type="Texture2D" uid="uid://bjnobwo06chtp" path="res://textures/ground.png" id="1_2q6dc"]
+[ext_resource type="Script" uid="uid://c6uldoy8e5wrp" path="res://scripts/level.gd" id="1_w7c3h"]
+[ext_resource type="AudioStream" uid="uid://cewqrn7evlood" path="res://sounds/goal.mp3" id="3_w8frs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g7b7a"]
+size = Vector2(1293, 46)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gyc6d"]
+size = Vector2(15, 188)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6qx4q"]
+size = Vector2(16, 206)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2q6dc"]
+size = Vector2(12, 507)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w7c3h"]
+size = Vector2(21, 1287)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w8frs"]
+size = Vector2(19.833801, 144.72668)
+
+[sub_resource type="LabelSettings" id="LabelSettings_g7b7a"]
+font_size = 146
+font_color = Color(1, 0, 0.5499997, 1)
+outline_size = 50
+outline_color = Color(0.1333332, 1, 0, 1)
+shadow_size = 85
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(25, 25)
+
+[node name="Level" type="Node2D" unique_id=202856951]
+script = ExtResource("1_w7c3h")
+
+[node name="LevelSprite" type="Sprite2D" parent="." unique_id=150500896]
+z_index = -1
+position = Vector2(641.5, 364)
+scale = Vector2(0.9324128, 0.9479167)
+texture = ExtResource("1_2q6dc")
+metadata/_edit_lock_ = true
+
+[node name="Ground" type="StaticBody2D" parent="." unique_id=1648263348]
+position = Vector2(0, 536)
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground" unique_id=1818754684]
+position = Vector2(636.5, -13)
+shape = SubResource("RectangleShape2D_g7b7a")
+
+[node name="SelfPost" type="Area2D" parent="." unique_id=1343377056]
+position = Vector2(74, 383)
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SelfPost" unique_id=460283497]
+position = Vector2(28.5, 21)
+shape = SubResource("RectangleShape2D_gyc6d")
+
+[node name="OpponentPost" type="Area2D" parent="." unique_id=3495066 groups=["own_goal"]]
+position = Vector2(1152, 383)
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="OpponentPost" unique_id=1545750647]
+position = Vector2(28.5, 21)
+shape = SubResource("RectangleShape2D_gyc6d")
+
+[node name="BlockedSpaces" type="StaticBody2D" parent="." unique_id=280267765]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BlockedSpaces" unique_id=896799421]
+position = Vector2(86, 402)
+shape = SubResource("RectangleShape2D_6qx4q")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="BlockedSpaces" unique_id=687938159]
+position = Vector2(1196, 402)
+shape = SubResource("RectangleShape2D_6qx4q")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="BlockedSpaces" unique_id=621158078]
+position = Vector2(1285, 251.5)
+shape = SubResource("RectangleShape2D_2q6dc")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="BlockedSpaces" unique_id=1358965795]
+position = Vector2(0, 252)
+shape = SubResource("RectangleShape2D_2q6dc")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="BlockedSpaces" unique_id=751290861]
+position = Vector2(637, 0)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_w7c3h")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="BlockedSpaces" unique_id=1884699852]
+position = Vector2(62.093094, 233.58734)
+rotation = 1.9076449
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_w8frs")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="BlockedSpaces" unique_id=918419185]
+position = Vector2(1226, 252)
+rotation = 1.2426745
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_w8frs")
+
+[node name="GoalEffect" type="Control" parent="." unique_id=624401545]
+process_mode = 3
+visible = false
+z_index = 2
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1283.0
+offset_bottom = 728.0
+metadata/_edit_lock_ = true
+
+[node name="ColorRect" type="ColorRect" parent="GoalEffect" unique_id=1339255747]
+modulate = Color(1, 1, 1, 0.3882353)
+layout_mode = 1
+offset_right = 1285.0
+offset_bottom = 728.0
+color = Color(9.658037, 10.8104315, 0, 1)
+
+[node name="Label" type="Label" parent="GoalEffect" unique_id=1537811268]
+layout_mode = 0
+offset_left = 419.0
+offset_top = 252.0
+offset_right = 1054.0
+offset_bottom = 452.0
+text = "GOAL....."
+label_settings = SubResource("LabelSettings_g7b7a")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="GoalEffect" unique_id=1900030101]
+stream = ExtResource("3_w8frs")
+
+[connection signal="body_shape_entered" from="SelfPost" to="." method="_on_self_post_body_shape_entered"]
+[connection signal="body_shape_entered" from="OpponentPost" to="." method="_on_opponent_post_body_shape_entered"]
+[connection signal="visibility_changed" from="GoalEffect" to="." method="_on_goal_effect_visibility_changed"]

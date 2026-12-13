@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://daoi5rpyqhptm"]
+
+[ext_resource type="Texture2D" uid="uid://b3utkvpoflunj" path="res://textures/left_button.png" id="1_8fujm"]
+[ext_resource type="Texture2D" uid="uid://2ywttf44m8no" path="res://textures/right_button.png" id="2_lfhnv"]
+[ext_resource type="Texture2D" uid="uid://bf00dya3uxumo" path="res://textures/jump_button.png" id="3_y28wq"]
+[ext_resource type="Script" uid="uid://c451s18nyv44o" path="res://scripts/gameplay_score.gd" id="4_lfhnv"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_md0e3"]
+font_size = 100
+outline_size = 12
+outline_color = Color(0, 0, 1, 1)
+shadow_size = 25
+shadow_color = Color(0, 0, 0, 0.87700003)
+shadow_offset = Vector2(2.56, 1.602)
+
+[node name="GamplayUI" type="CanvasLayer" unique_id=2064732041]
+
+[node name="LeftButton" type="TouchScreenButton" parent="." unique_id=259489767]
+position = Vector2(8, 544)
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("1_8fujm")
+action = "ui_left"
+
+[node name="RightButton" type="TouchScreenButton" parent="." unique_id=1617330917]
+position = Vector2(224, 544)
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("2_lfhnv")
+action = "ui_right"
+
+[node name="JumpButton" type="TouchScreenButton" parent="." unique_id=1112799375]
+position = Vector2(1088, 544)
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("3_y28wq")
+action = "ui_accept"
+
+[node name="GameplayScore" type="Label" parent="." unique_id=1240388411]
+offset_left = 587.0
+offset_top = 23.0
+offset_right = 740.0
+offset_bottom = 160.0
+label_settings = SubResource("LabelSettings_md0e3")
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4_lfhnv")

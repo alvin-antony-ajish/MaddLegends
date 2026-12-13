@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cl24oyrl4dixu"]
+
+[ext_resource type="Script" uid="uid://b141827273vsq" path="res://scripts/enemy.gd" id="1_m6lb5"]
+[ext_resource type="Texture2D" uid="uid://cnb02072wvun2" path="res://textures/araatu_annan.png" id="2_i61v0"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6qx4q"]
+radius = 34.0
+height = 106.0
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1233488968]
+script = ExtResource("1_m6lb5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=610839893]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_i61v0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=940754566]
+position = Vector2(0, 3)
+shape = SubResource("CapsuleShape2D_6qx4q")
