@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://glcpeawmb81q"]
 
-[ext_resource type="Texture2D" uid="uid://c2xjbguprah52" path="res://textures/abdulla.png" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://dwwsy7a6ymihc" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://dv01r4rxej2si" path="res://textures/player.png" id="2_g2els"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_qlg0r"]
 radius = 27.0
@@ -16,4 +16,4 @@ shape = SubResource("CapsuleShape2D_qlg0r")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=929678893]
 scale = Vector2(0.1, 0.1)
-texture = ExtResource("1_3vyb7")
+texture = ExtResource("2_g2els")

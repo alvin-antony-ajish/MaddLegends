@@ -5,6 +5,12 @@
 [ext_resource type="Texture2D" uid="uid://bf00dya3uxumo" path="res://textures/jump_button.png" id="3_y28wq"]
 [ext_resource type="Script" uid="uid://c451s18nyv44o" path="res://scripts/gameplay_score.gd" id="4_lfhnv"]
 
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_l2tck"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_lfhnv"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_y28wq"]
+
 [sub_resource type="LabelSettings" id="LabelSettings_md0e3"]
 font_size = 100
 outline_size = 12
@@ -19,19 +25,25 @@ shadow_offset = Vector2(2.56, 1.602)
 position = Vector2(8, 544)
 scale = Vector2(0.2, 0.2)
 texture_normal = ExtResource("1_8fujm")
+texture_pressed = SubResource("PlaceholderTexture2D_l2tck")
 action = "ui_left"
+visibility_mode = 1
 
 [node name="RightButton" type="TouchScreenButton" parent="." unique_id=1617330917]
 position = Vector2(224, 544)
 scale = Vector2(0.2, 0.2)
 texture_normal = ExtResource("2_lfhnv")
+texture_pressed = SubResource("PlaceholderTexture2D_lfhnv")
 action = "ui_right"
+visibility_mode = 1
 
 [node name="JumpButton" type="TouchScreenButton" parent="." unique_id=1112799375]
 position = Vector2(1088, 544)
 scale = Vector2(0.2, 0.2)
 texture_normal = ExtResource("3_y28wq")
+texture_pressed = SubResource("PlaceholderTexture2D_y28wq")
 action = "ui_accept"
+visibility_mode = 1
 
 [node name="GameplayScore" type="Label" parent="." unique_id=1240388411]
 offset_left = 587.0

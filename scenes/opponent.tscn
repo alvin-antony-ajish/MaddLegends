@@ -1,18 +1,18 @@
-[gd_scene format=3 uid="uid://iptxedy35j01"]
+[gd_scene format=3 uid="uid://b86av2ysol55"]
 
-[ext_resource type="Script" uid="uid://b141827273vsq" path="res://scripts/enemy.gd" id="1_t84f0"]
-[ext_resource type="Texture2D" uid="uid://dqdy3uixn36lh" path="res://textures/kratos.png" id="2_u47go"]
+[ext_resource type="Script" uid="uid://b141827273vsq" path="res://scripts/enemy.gd" id="1_pw4yr"]
+[ext_resource type="Texture2D" uid="uid://cfl477yws2bck" path="res://textures/opponent.png" id="2_ha0xr"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6qx4q"]
 radius = 34.0
 height = 106.0
 
 [node name="Enemy" type="CharacterBody2D" unique_id=1233488968]
-script = ExtResource("1_t84f0")
+script = ExtResource("1_pw4yr")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=610839893]
-scale = Vector2(0.11, 0.11)
-texture = ExtResource("2_u47go")
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_ha0xr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=940754566]
 position = Vector2(0, 3)

@@ -10,13 +10,10 @@ config_version=5
 
 [application]
 
-config/name="HeadBallAbdulla"
-run/main_scene="uid://cru1v016ge0aq"
-config/features=PackedStringArray("4.7", "GL Compatibility")
+config/name="MaddLegends"
+run/main_scene="uid://bou5qus6dlyug"
+config/features=PackedStringArray("4.8", "GL Compatibility")
 boot_splash/bg_color=Color(0, 0, 0, 1)
-config/icon="res://icon.svg"
-boot_splash/image="uid://c2xjbguprah52"
-boot_splash/minimum_display_time=2000
 
 [autoload]
 
@@ -41,7 +38,6 @@ own_goal=""
 
 [rendering]
 
-textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"

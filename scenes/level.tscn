@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://3mrrdic2wr0p"]
 
-[ext_resource type="Texture2D" uid="uid://bjnobwo06chtp" path="res://textures/ground.png" id="1_2q6dc"]
 [ext_resource type="Script" uid="uid://c6uldoy8e5wrp" path="res://scripts/level.gd" id="1_w7c3h"]
+[ext_resource type="Texture2D" uid="uid://dnihft3w0s0nu" path="res://textures/ground.jpg" id="2_w8frs"]
 [ext_resource type="AudioStream" uid="uid://cewqrn7evlood" path="res://sounds/goal.mp3" id="3_w8frs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g7b7a"]
@@ -38,7 +38,7 @@ script = ExtResource("1_w7c3h")
 z_index = -1
 position = Vector2(641.5, 364)
 scale = Vector2(0.9324128, 0.9479167)
-texture = ExtResource("1_2q6dc")
+texture = ExtResource("2_w8frs")
 metadata/_edit_lock_ = true
 
 [node name="Ground" type="StaticBody2D" parent="." unique_id=1648263348]

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bou5qus6dlyug"]
 
 [ext_resource type="Script" uid="uid://77ort4lrldtf" path="res://scripts/main_menu.gd" id="1_bqqt6"]
-[ext_resource type="Texture2D" uid="uid://cx0e8f74fbxkc" path="res://textures/menu_bg.png" id="1_l6cm7"]
 [ext_resource type="Script" uid="uid://d1ye0157x5xfj" path="res://scripts/start_button.gd" id="2_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://d3prbyklfwogf" path="res://textures/menu_bg.jpg" id="2_oa1go"]
 [ext_resource type="StyleBox" uid="uid://bv8pfi104bnw6" path="res://ui/hover.tres" id="3_8ln24"]
 [ext_resource type="StyleBox" uid="uid://btvmbc4iandqr" path="res://ui/pressed.tres" id="4_oa1go"]
 [ext_resource type="StyleBox" uid="uid://b3lc65a8gg57g" path="res://ui/normal.tres" id="4_rtw2f"]
@@ -24,7 +24,7 @@ outline_size = 10
 outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_g7b7a"]
-font_size = 25
+font_size = 29
 
 [node name="MainMenu" type="Control" unique_id=1018141614]
 layout_mode = 3
@@ -39,7 +39,7 @@ script = ExtResource("1_bqqt6")
 layout_mode = 0
 offset_right = 1280.0
 offset_bottom = 720.0
-texture = ExtResource("1_l6cm7")
+texture = ExtResource("2_oa1go")
 expand_mode = 1
 
 [node name="StartButton" type="Button" parent="." unique_id=563068563]
@@ -56,7 +56,7 @@ theme_override_font_sizes/font_size = 41
 theme_override_styles/normal = ExtResource("3_8ln24")
 theme_override_styles/pressed = ExtResource("4_oa1go")
 theme_override_styles/hover = ExtResource("4_rtw2f")
-text = "START GAME"
+text = "PLAY GAME"
 script = ExtResource("2_ekxnf")
 
 [node name="TotalPlayed" type="Label" parent="." unique_id=1406636958]
@@ -97,7 +97,7 @@ theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = ExtResource("4_rtw2f")
 theme_override_styles/pressed = ExtResource("4_oa1go")
 theme_override_styles/hover = ExtResource("3_8ln24")
-text = "CREDITS"
+text = "CREATOR"
 
 [node name="Creators" type="Control" parent="." unique_id=77141025]
 visible = false
@@ -118,17 +118,20 @@ offset_left = 80.0
 offset_top = 46.0
 offset_right = 1181.0
 offset_bottom = 547.0
-text = "This game is proudly dedicated to Abdulla — a legendary human being who contributed absolutely nothing to the development of this game, yet somehow managed to become the main character. 😭
+text = "MaddLegends
 
-We made this game specially for his loving memory, because apparently just annoying him in real life wasn't enough. ❤️
+THE PEOPLE (AND ENGINE) RESPONSIBLE
 
-Contributors:
-Abhinand • Alfas • Anwar • Riyan • Thomas • Alan • Alvin • Arush • Chris • Eldho • Eldho • Rittu • Vishnu
+GODOT ENGINE
+For making the impossible possible (and the errors very creative).
 
-No Abdulla was harmed during the development of this game. His ego, however, may not have survived. 💀"
+ALVINMAKESGAMES
+One developer. Too many ideas. Not enough coffee.
+
+MADDLEGENDS
+No football players were harmed during development. Probably."
 label_settings = SubResource("LabelSettings_g7b7a")
 horizontal_alignment = 1
-autowrap_mode = 2
 
 [node name="BackButton" type="Button" parent="Creators" unique_id=1238019213]
 layout_mode = 0

@@ -2,21 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqdy3uixn36lh"
-path="res://.godot/imported/kratos.png-9ef2c7c722c2cf8a9fb22fca54df10f6.ctex"
+uid="uid://dnihft3w0s0nu"
+path="res://.godot/imported/ground.jpg-df52e4c60c1d90fe6d15f10ace82c31a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://textures/kratos.png"
-dest_files=["res://.godot/imported/kratos.png-9ef2c7c722c2cf8a9fb22fca54df10f6.ctex"]
+source_file="res://textures/ground.jpg"
+dest_files=["res://.godot/imported/ground.jpg-df52e4c60c1d90fe6d15f10ace82c31a.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -25,6 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

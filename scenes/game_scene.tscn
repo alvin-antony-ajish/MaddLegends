@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://daoi5rpyqhptm" path="res://scenes/gamplay_ui.tscn" id="3_y3j0m"]
 [ext_resource type="PackedScene" uid="uid://d2ao7x48klmr7" path="res://scenes/ball.tscn" id="4_bw6k5"]
 [ext_resource type="AudioStream" uid="uid://c47ckh46qalqq" path="res://sounds/gameplay.mp3" id="6_rurhu"]
+[ext_resource type="PackedScene" uid="uid://b86av2ysol55" path="res://scenes/opponent.tscn" id="7_kk2rg"]
 
 [node name="GameScene" type="Node2D" unique_id=1588923902]
 script = ExtResource("1_y3j0m")
@@ -13,7 +14,7 @@ script = ExtResource("1_y3j0m")
 [node name="Level" parent="." unique_id=202856951 instance=ExtResource("1_ycayy")]
 
 [node name="Player" parent="." unique_id=559698353 instance=ExtResource("2_bw6k5")]
-position = Vector2(159, 383)
+position = Vector2(198, 447)
 
 [node name="GamplayUI" parent="." unique_id=2064732041 instance=ExtResource("3_y3j0m")]
 
@@ -29,3 +30,6 @@ position = Vector2(1043, 383)
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1674723069]
 stream = ExtResource("6_rurhu")
 autoplay = true
+
+[node name="Enemy" parent="." unique_id=1233488968 instance=ExtResource("7_kk2rg")]
+position = Vector2(1043, 447)

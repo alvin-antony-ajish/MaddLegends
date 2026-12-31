@@ -23,3 +23,4 @@ func _on_opponent_post_body_shape_entered(_body_rid: RID, body: Node2D, _body_sh
 func _on_goal_effect_visibility_changed() -> void:
 	if $GoalEffect.visible:
 		$"GoalEffect/AudioStreamPlayer".play(1.0)
+		Input.vibrate_handheld(500)
